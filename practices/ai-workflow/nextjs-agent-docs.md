@@ -16,7 +16,7 @@
 给出方案时列出所依据的文档路径；找不到依据的 API 要明确说明，不要猜。
 ```
 
-**实测结果**：见 [实验记录](../experiments/2026-12-24-nextjs-agent-docs/README.md)。已验证文档、规则写入和 MCP 端点存在；尚未对比 AI 的出错率是否下降。
+**实测结果**：见 [实验记录](../../experiments/ai-workflow/2026-12-24-nextjs-agent-docs/README.md)。已验证文档、规则写入和 MCP 端点存在；尚未对比 AI 的出错率是否下降。
 
 **不适用**：16.1 及更早版本没有自带文档；非 Next.js 项目。
 
