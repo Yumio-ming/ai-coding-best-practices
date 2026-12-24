@@ -5,6 +5,7 @@
 ## 目录
 
 - `practices/`：最佳实践，每篇包含做法、例子、实测结果和不适用的场景
+  - [让 AI 读项目自带的 Next.js 文档](practices/nextjs-agent-docs.md)
 - `radar.md`：新技术结论（现在用 / 先试试 / 观望 / 不用），附日期和来源
 - `experiments/`：可运行的例子和真实结果
 
