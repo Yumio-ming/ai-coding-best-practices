@@ -1,54 +1,61 @@
-# AI 编程最佳实践
+# AI Coding Best Practices
 
-在 AI 环境下做开发的实践笔记。只有亲手跑通、验证过的做法才会写成最佳实践。
+Practical notes on building software with AI. A technique is listed as a best practice only after it has been run and verified.
 
-## 实践目录
+README files are in English. Articles and notes are in Chinese.
 
-### AI 协作（`ai-workflow`）
+## Practices
 
-| 实践 | 解决什么问题 | 实测 | 验证日期 |
+### AI collaboration (`ai-workflow`)
+
+| Practice | Problem it solves | Evidence | Verified |
 |---|---|---|---|
-| [让 AI 读项目自带的 Next.js 文档](practices/ai-workflow/nextjs-agent-docs.md) | AI 写出过时或不存在的 API | [实验记录](experiments/ai-workflow/2026-12-24-nextjs-agent-docs/README.md) | 2026-12-24 |
+| [Have AI read the Next.js docs bundled with your project](practices/ai-workflow/nextjs-agent-docs.md) | AI writes outdated or non-existent APIs | [Experiment log](experiments/ai-workflow/2026-12-24-nextjs-agent-docs/README.md) | 2026-12-24 |
 
-### 构建 AI 应用（`ai-apps`）
+### Building AI apps (`ai-apps`)
 
-| 实践 | 解决什么问题 | 实测 | 验证日期 |
+| Practice | Problem it solves | Evidence | Verified |
 |---|---|---|---|
-| [结构化输出：先看停止原因，再解析 JSON](practices/ai-apps/structured-output-stop-reason.md) | 不合格的模型输出混进业务数据 | [可运行的例子](experiments/ai-apps/2026-12-25-structured-output-stop-reason/README.md) | 2026-12-25 |
+| [Structured output: check the stop reason before parsing JSON](practices/ai-apps/structured-output-stop-reason.md) | Invalid model output ends up in business data | [Runnable example](experiments/ai-apps/2026-12-25-structured-output-stop-reason/README.md) | 2026-12-25 |
 
-### 安全（`security`）
+### Security (`security`)
 
-| 实践 | 解决什么问题 | 实测 | 验证日期 |
+| Practice | Problem it solves | Evidence | Verified |
 |---|---|---|---|
-| [Server Action：校验格式之后，还要校验归属](practices/security/server-action-auth.md) | 登录用户能改别人的数据 | [可运行的例子](experiments/security/2026-12-24-server-action-auth/README.md) | 2026-12-24 |
+| [Server Actions: check ownership, not just input format](practices/security/server-action-auth.md) | Signed-in users can change other people's data | [Runnable example](experiments/security/2026-12-24-server-action-auth/README.md) | 2026-12-24 |
 
-## 新技术
+## Notes
 
-[新技术结论](radar.md)：现在用 / 先试试 / 观望 / 不用，附日期和来源。
+Background, reasoning and pitfalls: see the [notes index](docs/README.md).
 
-## 运行
+## Technology radar
 
-仓库是 pnpm + Nx 的 monorepo，每个可运行的例子是一个独立的包。需要 Node.js 22.18 及以上和 pnpm。
+[Verdicts on new technology](radar.md): use now, try, watch or skip, each with a date and source.
+
+## Getting started
+
+This is a pnpm + Nx monorepo. Each runnable example is its own package. You need pnpm and Node.js 22.18 or later.
 
 ```bash
-pnpm install            # 一次装好所有例子
-pnpm check              # 构建、类型检查、测试全部例子；没改过的直接用缓存
-pnpm check:affected     # 只检查相对 main 有改动的例子
+pnpm install            # install dependencies for every example
+pnpm check              # build, typecheck and test everything; unchanged work comes from the cache
+pnpm check:affected     # check only the examples that differ from main
 ```
 
-只跑一个例子：`pnpm nx run-many -t build typecheck test -p <包名>`。
+To check one example, run `pnpm nx run-many -t build typecheck test -p <package-name>`.
 
-依赖解析加速（可选，实验性）：[pnpr](tools/pnpr/README.md)。
+Optional and experimental: [faster dependency resolution with pnpr](tools/pnpr/README.md).
 
-## 文件怎么放
+## Repository layout
 
 ```text
-README.md                          总目录，从这里找
-radar.md                           新技术结论
-practices/<分类>/<主题>.md          怎么做：先读这里
-experiments/<分类>/<日期>-<主题>/    怎么验证的：代码和结果；有 package.json 的自动成为一个包
-tools/                             仓库自己用的工具
-pnpm-workspace.yaml, nx.json       monorepo 配置
+README.md                               index, start here
+radar.md                                verdicts on new technology
+practices/<category>/<topic>.md         what to do: short, ready to apply
+docs/<category>/<topic>.md              notes: how it works, why, and pitfalls
+experiments/<category>/<date>-<topic>/  proof: code and results; a package.json makes it a package
+tools/                                  tools used by this repository
+pnpm-workspace.yaml, nx.json            monorepo configuration
 ```
 
-同一个主题在两边使用相同的分类和主题名。现有分类放不下时才新建分类，并在上面的目录里加一节。
+A topic uses the same category and name in every folder. Add a category only when none of the existing ones fit.

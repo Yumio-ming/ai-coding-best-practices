@@ -3,6 +3,7 @@
   "defaultBase": "main",
   "analytics": false,
   "neverConnectToCloud": true,
+  "useDaemonProcess": false,
   "namedInputs": {
     "default": ["{projectRoot}/**/*", "!{projectRoot}/**/*.md", "sharedGlobals"],
     "sharedGlobals": ["{workspaceRoot}/pnpm-workspace.yaml", { "runtime": "node --version" }]
