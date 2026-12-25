@@ -17,6 +17,7 @@ README files are in English. Articles and notes are in Chinese.
 | Practice | Problem it solves | Evidence | Verified |
 |---|---|---|---|
 | [Structured output: check the stop reason before parsing JSON](practices/ai-apps/structured-output-stop-reason.md) | Invalid model output ends up in business data | [Runnable example](experiments/ai-apps/2026-12-25-structured-output-stop-reason/README.md) | 2026-12-25 |
+| [LangGraph: decide how state merges and how loops stop](practices/ai-apps/langgraph-state-and-flow.md) | Results are silently lost, or rejected content is still published | [Runnable example](experiments/ai-apps/2026-12-25-langgraph-state-and-flow/README.md) | 2026-12-25 |
 
 ### Security (`security`)
 

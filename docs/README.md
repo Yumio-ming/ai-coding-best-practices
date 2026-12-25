@@ -2,6 +2,12 @@
 
 Learning notes, written in Chinese. They explain how things work, why a decision was made and which pitfalls came up. For steps you can apply right away, see the [practices](../README.md#practices).
 
+## Building AI apps (`ai-apps`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [LangGraph state and flow control](ai-apps/langgraph-state-and-flow.md) | How steps run and merge, why routing styles should not be mixed, and state carried across turns | 2026-12-25 |
+
 ## Tooling (`tooling`)
 
 | Note | What it covers | Updated |
