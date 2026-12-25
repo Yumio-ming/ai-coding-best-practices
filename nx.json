@@ -4,6 +4,7 @@
   "analytics": false,
   "neverConnectToCloud": true,
   "useDaemonProcess": false,
+  "cacheDirectory": ".nx/cache",
   "namedInputs": {
     "default": ["{projectRoot}/**/*", "!{projectRoot}/**/*.md", "sharedGlobals"],
     "sharedGlobals": ["{workspaceRoot}/pnpm-workspace.yaml", { "runtime": "node --version" }]
