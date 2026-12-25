@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "defaultBase": "main",
+  "analytics": false,
+  "neverConnectToCloud": true,
+  "namedInputs": {
+    "default": ["{projectRoot}/**/*", "!{projectRoot}/**/*.md", "sharedGlobals"],
+    "sharedGlobals": ["{workspaceRoot}/pnpm-workspace.yaml", { "runtime": "node --version" }]
+  },
+  "targetDefaults": {
+    "build": {
+      "cache": true,
+      "inputs": ["default", "^default"],
+      "dependsOn": ["^build"],
+      "outputs": ["{projectRoot}/next-env.d.ts", "{projectRoot}/.next", "!{projectRoot}/.next/cache", "{projectRoot}/dist"]
+    },
+    "typecheck": { "cache": true, "inputs": ["default", "^default"], "dependsOn": ["build"] },
+    "test": { "cache": true, "inputs": ["default", "^default"], "dependsOn": ["build"] }
+  }
+}

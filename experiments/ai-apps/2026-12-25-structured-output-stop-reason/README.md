@@ -4,11 +4,11 @@
 
 ## 运行
 
+在仓库根目录运行：
+
 ```bash
-npm ci
-npm run typecheck
-npm run build
-npm test
+pnpm install
+pnpm nx run-many -t build typecheck test -p structured-output-stop-reason
 ```
 
 不需要 API 密钥。测试用真实 SDK 向本地假服务发 HTTP 请求，**模型的回复是构造的，没有调用真实的 Claude API**。

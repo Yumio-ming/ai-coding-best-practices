@@ -4,11 +4,11 @@
 
 ## 运行
 
+在仓库根目录运行：
+
 ```bash
-npm ci
-npm run build
-npm run typecheck
-npm test
+pnpm install
+pnpm nx run-many -t build typecheck test -p server-action-auth
 ```
 
 测试会启动生产构建，像浏览器一样提交表单，但把 `itemId` 改成别人的。

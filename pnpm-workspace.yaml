@@ -1,0 +1,6 @@
+packages:
+  - experiments/*/*
+
+# 默认不允许依赖运行安装脚本；nx 不跑也能用。
+allowBuilds:
+  nx: false

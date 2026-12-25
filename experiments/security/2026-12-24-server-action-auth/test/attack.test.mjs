@@ -1,4 +1,4 @@
-// 对生产构建发送真实 HTTP 请求。先运行 npm run build。
+// 对生产构建发送真实 HTTP 请求。先运行 build。
 import assert from 'node:assert/strict'
 import { spawn } from 'node:child_process'
 import { createRequire } from 'node:module'

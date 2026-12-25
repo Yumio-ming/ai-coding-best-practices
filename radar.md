@@ -4,6 +4,8 @@
 
 | 日期 | 技术 | 结论 | 理由与代价 | 状态 | 来源 |
 |---|---|---|---|---|---|
+| 2026-12-25 | pnpm 12 workspace + Nx 24 | 现在用 | 多个例子共用一份 lockfile，没改过的任务直接用缓存；要多维护 `nx.json`，镜像源可能缺少 Nx 的平台原生包 | 已在本仓库验证 | [Nx 文档](https://nx.dev/docs/guides/adopting-nx/adding-to-monorepo) |
+| 2026-12-25 | pnpr 0.1.0-alpha.24 | 先试试 | 由服务器解析依赖；仍是 alpha，要登录，服务器没开时安装会失败，许可证为 PolyForm Shield（非开源） | 已在本机验证，未在团队或 CI 中使用 | [官方文档](https://pnpm.io/pnpr/install-acceleration) |
 | 2026-12-25 | Claude Opus 5.6 / Sonnet 5.6 与 `schema_enforcement_failed` | 先试试 | 适合编程和 agent；从 5.5 切换前要先处理新的停止原因，并按迁移清单检查，旧代码可能不兼容 | 停止原因的处理已用假服务验证，未调用真实 API | [更新说明](https://platform.claude.com/docs/en/release-notes/overview) |
 | 2026-12-25 | Node.js 12 月安全更新 | 现在用 | Node 26 升到 26.15.1（`JSON.parse` 严重漏洞，捕获异常也没用）；22 和 24 不受该漏洞影响，但另有高危修复，应升到 22.24.0 / 24.24.0 | 未验证 | [JSON.parse 漏洞](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability)、[12 月 9 日安全更新](https://nodejs.org/en/blog/vulnerability/december-2026-security-releases) |
 | 2026-12-25 | TypeScript 7.1 | 先试试 | 新增供工具使用的编译器 API；升级前先确认 lint、构建插件等依赖是否兼容 | 小项目的类型检查和构建已跑通，新 API 未验证 | [官方公告](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/) |

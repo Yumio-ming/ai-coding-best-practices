@@ -1,0 +1,7 @@
+storage: ../../.pnpr
+secret: ${PNPR_SECRET}
+listen: 127.0.0.1:7677
+routes:
+  # 部分代理软件会把域名解析到这个虚拟网段（fake-ip），不放行就连不上 npm。
+  allowedPrivateNetworks:
+    - 198.18.0.0/15

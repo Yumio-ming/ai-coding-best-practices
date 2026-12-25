@@ -26,13 +26,29 @@
 
 [新技术结论](radar.md)：现在用 / 先试试 / 观望 / 不用，附日期和来源。
 
+## 运行
+
+仓库是 pnpm + Nx 的 monorepo，每个可运行的例子是一个独立的包。需要 Node.js 22.18 及以上和 pnpm。
+
+```bash
+pnpm install            # 一次装好所有例子
+pnpm check              # 构建、类型检查、测试全部例子；没改过的直接用缓存
+pnpm check:affected     # 只检查相对 main 有改动的例子
+```
+
+只跑一个例子：`pnpm nx run-many -t build typecheck test -p <包名>`。
+
+依赖解析加速（可选，实验性）：[pnpr](tools/pnpr/README.md)。
+
 ## 文件怎么放
 
 ```text
 README.md                          总目录，从这里找
 radar.md                           新技术结论
 practices/<分类>/<主题>.md          怎么做：先读这里
-experiments/<分类>/<日期>-<主题>/    怎么验证的：代码和结果
+experiments/<分类>/<日期>-<主题>/    怎么验证的：代码和结果；有 package.json 的自动成为一个包
+tools/                             仓库自己用的工具
+pnpm-workspace.yaml, nx.json       monorepo 配置
 ```
 
 同一个主题在两边使用相同的分类和主题名。现有分类放不下时才新建分类，并在上面的目录里加一节。
