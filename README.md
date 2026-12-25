@@ -10,6 +10,12 @@
 |---|---|---|---|
 | [让 AI 读项目自带的 Next.js 文档](practices/ai-workflow/nextjs-agent-docs.md) | AI 写出过时或不存在的 API | [实验记录](experiments/ai-workflow/2026-12-24-nextjs-agent-docs/README.md) | 2026-12-24 |
 
+### 构建 AI 应用（`ai-apps`）
+
+| 实践 | 解决什么问题 | 实测 | 验证日期 |
+|---|---|---|---|
+| [结构化输出：先看停止原因，再解析 JSON](practices/ai-apps/structured-output-stop-reason.md) | 不合格的模型输出混进业务数据 | [可运行的例子](experiments/ai-apps/2026-12-25-structured-output-stop-reason/README.md) | 2026-12-25 |
+
 ### 安全（`security`）
 
 | 实践 | 解决什么问题 | 实测 | 验证日期 |
