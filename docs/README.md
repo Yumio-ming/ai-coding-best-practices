@@ -7,6 +7,7 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | Note | What it covers | Updated |
 |---|---|---|
 | [LangGraph state and flow control](ai-apps/langgraph-state-and-flow.md) | How steps run and merge, why routing styles should not be mixed, and state carried across turns | 2026-12-25 |
+| [LangGraph persistence and human approval](ai-apps/langgraph-human-approval.md) | Why nodes rerun on resume, crash recovery, idempotency keys and approval IDs | 2026-12-25 |
 
 ## Tooling (`tooling`)
 

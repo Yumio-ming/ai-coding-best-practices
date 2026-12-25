@@ -216,6 +216,25 @@ importers:
         specifier: 24.2.1
         version: 24.2.1(typescript@5.9.3)
 
+  experiments/ai-apps/2026-12-25-langgraph-human-approval:
+    dependencies:
+      '@langchain/core':
+        specifier: 1.5.7
+        version: 1.5.7(@opentelemetry/api@1.10.0)
+      '@langchain/langgraph':
+        specifier: 1.8.2
+        version: 1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@types/node':
+        specifier: 22.20.8
+        version: 22.20.8
+      typescript:
+        specifier: 7.1.2
+        version: 7.1.2
+
   experiments/ai-apps/2026-12-25-langgraph-state-and-flow:
     dependencies:
       '@langchain/core':

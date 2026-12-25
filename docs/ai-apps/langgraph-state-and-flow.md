@@ -57,6 +57,6 @@ LangGraph 按“步”（super-step）执行。同一步里的节点并行运行
 ## 还没验证
 
 - 接入真实模型后的效果和成本。
-- 中断恢复和人工确认，留到下一篇。
+- 中断恢复和人工确认：已写成[下一篇](langgraph-human-approval.md)。
 
 来源：[Graph API](https://docs.langchain.com/oss/javascript/langgraph/graph-api)、[使用 Graph API](https://docs.langchain.com/oss/javascript/langgraph/use-graph-api)，查阅于 2026-12-25。
