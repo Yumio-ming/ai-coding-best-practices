@@ -4,6 +4,7 @@
 
 | 日期 | 技术 | 结论 | 理由与代价 | 状态 | 来源 |
 |---|---|---|---|---|---|
+| 2026-12-26 | Next.js 17 将移除 webpack（预计 2027 年初） | 先试试 | 没有自定义 webpack 配置的项目，升到 16.5 并去掉 `--webpack` 通常就够；有自定义 loader 或插件的先按迁移指南检查。Next.js 16 LTS 会在 17 发布后继续维护至少 18 个月，不必赶 | 未验证 | [官方公告](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack) |
 | 2026-12-25 | Claude Resumable Messages（beta） | 先试试 | 长回答因 `max_tokens` 或超时中断后，可凭 token 接着生成，不用重来；仍是 beta，每次续写请求都计费，短回答可能拿不到 token | 未验证 | [官方文档](https://platform.claude.com/docs/en/build-with-claude/resumption) |
 | 2026-12-25 | pnpm 12 workspace + Nx 24 | 现在用 | 多个例子共用一份 lockfile，没改过的任务直接用缓存；要多维护 `nx.json`，镜像源可能缺少 Nx 的平台原生包 | 已在本仓库验证 | [Nx 文档](https://nx.dev/docs/guides/adopting-nx/adding-to-monorepo) |
 | 2026-12-25 | pnpr 0.1.0-alpha.24 | 先试试 | 由服务器解析依赖；仍是 alpha，要登录，服务器没开时安装会失败，许可证为 PolyForm Shield（非开源） | 已在本机验证，未在团队或 CI 中使用 | [官方文档](https://pnpm.io/pnpr/install-acceleration) |

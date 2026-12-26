@@ -59,6 +59,6 @@ LangGraph 对过期的 ID 不报错，只是什么都不做；写错 `thread_id`
 
 - `PostgresSaver` 等官方数据库 checkpointer，以及多台服务器同时恢复同一个流程。
 - 真实模型和真实支付服务。
-- 工具调用的错误处理与循环上限，留到下一篇。
+- 工具调用的错误处理与循环上限，见[下一篇](langgraph-tool-errors.md)。
 
 来源：[Interrupts](https://docs.langchain.com/oss/javascript/langgraph/interrupts)、[Fault tolerance](https://docs.langchain.com/oss/javascript/langgraph/fault-tolerance)、[Checkpointers](https://docs.langchain.com/oss/javascript/langgraph/checkpointers)，查阅于 2026-12-25。
