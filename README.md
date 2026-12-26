@@ -20,6 +20,7 @@ README files are in English. Articles and notes are in Chinese.
 | [LangGraph: decide how state merges and how loops stop](practices/ai-apps/langgraph-state-and-flow.md) | Results are silently lost, or rejected content is still published | [Runnable example](experiments/ai-apps/2026-12-25-langgraph-state-and-flow/README.md) | 2026-12-25 |
 | [LangGraph: run approved actions once, exactly as approved](practices/ai-apps/langgraph-human-approval.md) | Approval gets bypassed, or an action repeats after a crash | [Runnable example](experiments/ai-apps/2026-12-25-langgraph-human-approval/README.md) | 2026-12-25 |
 | [LangGraph: handle tool errors and cap the loop](practices/ai-apps/langgraph-tool-errors.md) | Tool errors leak internals, retries duplicate writes, or a loop has no clear limit | [Runnable example](experiments/ai-apps/2026-12-26-langgraph-tool-errors/README.md) | 2026-12-26 |
+| [deepagents: set tools, approval and limits for every subagent](practices/ai-apps/deepagents-subagents.md) | Subagents bypass approval, file rules or call limits set on the main agent | [Runnable example](experiments/ai-apps/2026-12-26-deepagents-subagents/README.md) | 2026-12-26 |
 
 ### Security (`security`)
 
