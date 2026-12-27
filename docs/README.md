@@ -11,6 +11,7 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | [LangGraph tool errors and limits](ai-apps/langgraph-tool-errors.md) | Errors as prompts, how middleware changes error handling, two kinds of retry, and why the official limit can lock a thread | 2026-12-26 |
 | [deepagents subagent boundaries](ai-apps/deepagents-subagents.md) | What subagents inherit, why approval placement matters, and how call counts multiply | 2026-12-26 |
 | [LangGraph agent evals](ai-apps/langgraph-evals.md) | What each way of grading misses, how the `agentevals` modes behave, why averages hide serious errors, and how to read pass rates | 2026-12-27 |
+| [Cancelling and interrupting streamed answers](ai-apps/streaming-cancellation.md) | Why disconnects do not reach the model by default, how `request.signal` and `cancel()` differ, and why a 200 status does not mean success | 2026-12-27 |
 
 ## Tooling (`tooling`)
 
