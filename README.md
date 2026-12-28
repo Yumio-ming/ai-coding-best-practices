@@ -23,6 +23,7 @@ README files are in English. Articles and notes are in Chinese.
 | [deepagents: set tools, approval and limits for every subagent](practices/ai-apps/deepagents-subagents.md) | Subagents bypass approval, file rules or call limits set on the main agent | [Runnable example](experiments/ai-apps/2026-12-26-deepagents-subagents/README.md) | 2026-12-26 |
 | [LangGraph: evaluate results over repeated runs](practices/ai-apps/langgraph-evals.md) | Evals pass while the agent lies about its actions, or takes ones it should not | [Runnable example](experiments/ai-apps/2026-12-27-langgraph-evals/README.md) | 2026-12-27 |
 | [Streaming: stop generating when the user leaves](practices/ai-apps/streaming-cancellation.md) | The model keeps writing after the user leaves, or half an answer looks complete | [Runnable example](experiments/ai-apps/2026-12-27-streaming-cancellation/README.md) | 2026-12-27 |
+| [Bulk requests: limit concurrency, pause together, resume](practices/ai-apps/bulk-requests.md) | One failure loses every result, or a rerun pays for finished work again | [Runnable example](experiments/ai-apps/2026-12-28-bulk-requests/README.md) | 2026-12-28 |
 
 ### Next.js (`nextjs`)
 
