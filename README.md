@@ -24,6 +24,12 @@ README files are in English. Articles and notes are in Chinese.
 | [LangGraph: evaluate results over repeated runs](practices/ai-apps/langgraph-evals.md) | Evals pass while the agent lies about its actions, or takes ones it should not | [Runnable example](experiments/ai-apps/2026-12-27-langgraph-evals/README.md) | 2026-12-27 |
 | [Streaming: stop generating when the user leaves](practices/ai-apps/streaming-cancellation.md) | The model keeps writing after the user leaves, or half an answer looks complete | [Runnable example](experiments/ai-apps/2026-12-27-streaming-cancellation/README.md) | 2026-12-27 |
 
+### Next.js (`nextjs`)
+
+| Practice | Problem it solves | Evidence | Verified |
+|---|---|---|---|
+| [Caching: show users their own changes right away](practices/nextjs/use-cache-invalidation.md) | A change is saved, but the page still shows the old content | [Runnable example](experiments/nextjs/2026-12-28-use-cache-invalidation/README.md) | 2026-12-28 |
+
 ### Security (`security`)
 
 | Practice | Problem it solves | Evidence | Verified |

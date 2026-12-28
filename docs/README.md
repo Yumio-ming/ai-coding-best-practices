@@ -13,6 +13,12 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | [LangGraph agent evals](ai-apps/langgraph-evals.md) | What each way of grading misses, how the `agentevals` modes behave, why averages hide serious errors, and how to read pass rates | 2026-12-27 |
 | [Cancelling and interrupting streamed answers](ai-apps/streaming-cancellation.md) | Why disconnects do not reach the model by default, how `request.signal` and `cancel()` differ, and why a 200 status does not mean success | 2026-12-27 |
 
+## Next.js (`nextjs`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [Next.js cache invalidation](nextjs/use-cache-invalidation.md) | Expired versus stale, what a Server Action adds, multiple instances, and why the first tests missed the bug | 2026-12-28 |
+
 ## Tooling (`tooling`)
 
 | Note | What it covers | Updated |
