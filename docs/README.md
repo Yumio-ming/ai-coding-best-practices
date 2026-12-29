@@ -2,6 +2,12 @@
 
 Learning notes, written in Chinese. They explain how things work, why a decision was made and which pitfalls came up. For steps you can apply right away, see the [practices](../README.md#practices).
 
+## AI collaboration (`ai-workflow`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [How Claude Code hooks fail](ai-workflow/claude-code-hooks.md) | Why a broken hook lets everything through, when to let the AI stop, how to detect changes, and how to test hooks with a fake API | 2026-12-29 |
+
 ## Building AI apps (`ai-apps`)
 
 | Note | What it covers | Updated |

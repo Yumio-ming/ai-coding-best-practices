@@ -402,6 +402,15 @@ importers:
         specifier: 7.1.2
         version: 7.1.2
 
+  experiments/ai-workflow/2026-12-29-claude-code-hooks:
+    devDependencies:
+      '@types/node':
+        specifier: 22.20.8
+        version: 22.20.8
+      typescript:
+        specifier: 7.1.2
+        version: 7.1.2
+
   experiments/nextjs/2026-12-28-use-cache-invalidation:
     dependencies:
       next:

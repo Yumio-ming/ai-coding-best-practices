@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "noEmit": false, "rootDir": "template/.claude/hooks", "outDir": "dist" },
+  "include": ["template/.claude/hooks/*.mts"]
+}
