@@ -13,6 +13,7 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | [LangGraph agent evals](ai-apps/langgraph-evals.md) | What each way of grading misses, how the `agentevals` modes behave, why averages hide serious errors, and how to read pass rates | 2026-12-27 |
 | [Cancelling and interrupting streamed answers](ai-apps/streaming-cancellation.md) | Why disconnects do not reach the model by default, how `request.signal` and `cancel()` differ, and why a 200 status does not mean success | 2026-12-27 |
 | [Bulk model requests](ai-apps/bulk-requests.md) | Why `Promise.all` loses results, how rate limits refill, why the pause lives in SDK middleware, and why resuming is not exactly-once | 2026-12-28 |
+| [MCP server boundaries](ai-apps/mcp-server-boundaries.md) | Why paths are checked twice, why half a line on stdout is worse than a full one, what errors reveal, and why a server may start twice | 2026-12-29 |
 
 ## Next.js (`nextjs`)
 
