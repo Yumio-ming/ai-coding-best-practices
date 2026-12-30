@@ -32,6 +32,7 @@ README files are in English. Articles and notes are in Chinese.
 | Practice | Problem it solves | Evidence | Verified |
 |---|---|---|---|
 | [Caching: show users their own changes right away](practices/nextjs/use-cache-invalidation.md) | A change is saved, but the page still shows the old content | [Runnable example](experiments/nextjs/2026-12-28-use-cache-invalidation/README.md) | 2026-12-28 |
+| [Forms: keep the input when saving fails, save only once](practices/nextjs/form-submit.md) | An error wipes the form, or a retry saves the same thing twice | [Runnable example](experiments/nextjs/2026-12-30-form-submit/README.md) | 2026-12-30 |
 
 ### Security (`security`)
 
