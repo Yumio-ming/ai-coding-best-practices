@@ -26,6 +26,7 @@ README files are in English. Articles and notes are in Chinese.
 | [Streaming: stop generating when the user leaves](practices/ai-apps/streaming-cancellation.md) | The model keeps writing after the user leaves, or half an answer looks complete | [Runnable example](experiments/ai-apps/2026-12-27-streaming-cancellation/README.md) | 2026-12-27 |
 | [Bulk requests: limit concurrency, pause together, resume](practices/ai-apps/bulk-requests.md) | One failure loses every result, or a rerun pays for finished work again | [Runnable example](experiments/ai-apps/2026-12-28-bulk-requests/README.md) | 2026-12-28 |
 | [MCP servers: contain paths, protect stdout, limit output](practices/ai-apps/mcp-server-boundaries.md) | A tool reads files outside its folder, floods the model with text, or hangs because of a debug print | [Runnable example](experiments/ai-apps/2026-12-29-mcp-server-boundaries/README.md) | 2026-12-29 |
+| [RAG permissions: filter in the database, then check for missing results](practices/ai-apps/rag-permission-filter.md) | Users find documents they may not read, or get "nothing found" when readable ones exist | [Runnable example](experiments/ai-apps/2026-12-30-rag-permission-filter/README.md) | 2026-12-30 |
 
 ### Next.js (`nextjs`)
 

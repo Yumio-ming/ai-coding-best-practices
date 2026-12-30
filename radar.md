@@ -4,6 +4,7 @@
 
 | 日期 | 技术 | 结论 | 理由与代价 | 状态 | 来源 |
 |---|---|---|---|---|---|
+| 2026-12-30 | pgvector 1.0.0（12-08 发布） | 先试试 | HNSW 默认开启迭代扫描，带权限或租户过滤的搜索不再轻易返回 0 条；仍有扫描上限。升级前，把按距离过滤的查询改成 materialized CTE，否则可能变慢；不再支持 PostgreSQL 13 和 14 | 新默认值已在本仓库验证，升级过程和速度未验证 | [更新日志](https://github.com/pgvector/pgvector/blob/master/CHANGELOG.md)、[升级说明](https://github.com/pgvector/pgvector#upgrade-notes) |
 | 2026-12-29 | MCP TypeScript SDK v2（`@modelcontextprotocol/server`） | 现在用 | 新项目直接用 v2，同时支持新旧两代协议。旧包 `@modelcontextprotocol/sdk`（v1）只承诺维护到 v2 发布后至少 6 个月，最早 2027 年 1 月底就可能停止，用 v1 的项目该安排迁移了 | v2 服务器已在本仓库验证；官方迁移工具未验证 | [SDK 说明](https://github.com/modelcontextprotocol/typescript-sdk)、[迁移指南](https://ts.sdk.modelcontextprotocol.io/v2/migration/upgrade-to-v2) |
 | 2026-12-27 | Next.js 12 月安全更新（12-15 发布） | 现在用 | 升到 16.5.2 / 15.5.31 或更高，修复 5 个高危漏洞。其中一个影响流式的 `GET` 接口：`HEAD` 请求可能让内存无限增长。另外，官方不再把绕过 Proxy（middleware）当作漏洞，权限检查要放在数据访问处 | 未复现漏洞；本仓库的例子用的是 16.5.3 | [官方公告](https://nextjs.org/blog/december-2026-security-release) |
 | 2026-12-26 | Next.js 17 将移除 webpack（预计 2027 年初） | 先试试 | 没有自定义 webpack 配置的项目，升到 16.5 并去掉 `--webpack` 通常就够；有自定义 loader 或插件的先按迁移指南检查。Next.js 16 LTS 会在 17 发布后继续维护至少 18 个月，不必赶 | 未验证 | [官方公告](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack) |

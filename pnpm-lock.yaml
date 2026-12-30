@@ -402,6 +402,34 @@ importers:
         specifier: 7.1.2
         version: 7.1.2
 
+  experiments/ai-apps/2026-12-30-rag-permission-filter:
+    dependencies:
+      '@electric-sql/pglite':
+        specifier: 0.6.4
+        version: 0.6.4
+      '@electric-sql/pglite-pgvector':
+        specifier: 0.2.0
+        version: 0.2.0(@electric-sql/pglite@0.6.4)
+      '@langchain/core':
+        specifier: 1.5.7
+        version: 1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))
+      '@langchain/langgraph':
+        specifier: 1.8.2
+        version: 1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+      langchain:
+        specifier: 1.6.16
+        version: 1.6.16(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@types/node':
+        specifier: 22.20.8
+        version: 22.20.8
+      typescript:
+        specifier: 7.1.2
+        version: 7.1.2
+
   experiments/ai-workflow/2026-12-29-claude-code-hooks:
     devDependencies:
       '@types/node':
@@ -520,6 +548,14 @@ packages:
   '@clack/prompts@1.7.0':
     resolution: {integrity: sha512-y7/yvZ2TPAnR9+jnc00klvNNLkJiXFFrQA/hlLCcxA9a2A4zQIOimyFQ9XfwYKiGD1fb5GY8vbKIIgO8d5Tb2A==}
     engines: {node: '>= 20.12.0'}
+
+  '@electric-sql/pglite-pgvector@0.2.0':
+    resolution: {integrity: sha512-hxe3TALnZek72lDKIeCstM1PJ+/8Jv/rhRYwhO+P4hBJELJzBGqkbOipgZNxfGhEqu46uRHLl2dmVydl1xhLlQ==}
+    peerDependencies:
+      '@electric-sql/pglite': 0.6.4
+
+  '@electric-sql/pglite@0.6.4':
+    resolution: {integrity: sha512-iRuBmkwJ0/vjJ9YQDJC1kk5s1eZI+hiNE9bvLXF7FaO0nvLyYc31l4sek+oDmBkBYz8rJp/XK6gg3SnTdNs0vQ==}
 
   '@emnapi/core@1.11.3':
     resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
@@ -1339,6 +1375,12 @@ packages:
     peerDependencies:
       '@langchain/core': ^1.5.7
 
+  langchain@1.6.16:
+    resolution: {integrity: sha512-ANud/+pkddeDa7CYhQBVdGYue7iBoJIWqhvgXrJGbwbkWyM9+3JSCC5qSQ6Qc/ZAAJRSuplhf8oZDM1dS6gVtA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@langchain/core': ^1.5.7
+
   langsmith@0.16.2:
     resolution: {integrity: sha512-Ae3gC1NrryNalp+YkzBy1Ussc6xHK18NHSKop+adHE+e3h7lGM8hq41bprnhCE01s/eIQBd5HZZreBFk6M467Q==}
     peerDependencies:
@@ -1730,6 +1772,12 @@ snapshots:
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.0
       sisteransi: 1.0.5
+
+  '@electric-sql/pglite-pgvector@0.2.0(@electric-sql/pglite@0.6.4)':
+    dependencies:
+      '@electric-sql/pglite': 0.6.4
+
+  '@electric-sql/pglite@0.6.4': {}
 
   '@emnapi/core@1.11.3':
     dependencies:
@@ -2360,6 +2408,23 @@ snapshots:
   jsonc-parser@3.3.1: {}
 
   langchain@1.6.14(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+    dependencies:
+      '@langchain/core': 1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))
+      '@langchain/langgraph': 1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))
+      langsmith: 0.16.2(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - '@modelcontextprotocol/sdk'
+      - '@opentelemetry/api'
+      - '@opentelemetry/exporter-trace-otlp-proto'
+      - '@opentelemetry/sdk-trace-base'
+      - openai
+      - react
+      - react-dom
+      - ws
+
+  langchain@1.6.16(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@langchain/core': 1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7))
       '@langchain/langgraph': 1.8.2(@langchain/core@1.5.7(@opentelemetry/api@1.10.0)(openai@7.82.1(undici@7.30.1)(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
