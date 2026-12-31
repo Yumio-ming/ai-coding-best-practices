@@ -35,6 +35,12 @@ README files are in English. Articles and notes are in Chinese.
 | [Caching: show users their own changes right away](practices/nextjs/use-cache-invalidation.md) | A change is saved, but the page still shows the old content | [Runnable example](experiments/nextjs/2026-12-28-use-cache-invalidation/README.md) | 2026-12-28 |
 | [Forms: keep the input when saving fails, save only once](practices/nextjs/form-submit.md) | An error wipes the form, or a retry saves the same thing twice | [Runnable example](experiments/nextjs/2026-12-30-form-submit/README.md) | 2026-12-30 |
 
+### React (`react`)
+
+| Practice | Problem it solves | Evidence | Verified |
+|---|---|---|---|
+| [Streaming chat: render only what changed](practices/react/streaming-chat-render.md) | Long conversations get slow because every new piece of text redraws all of it | [Runnable example](experiments/react/2026-12-31-streaming-chat-render/README.md) | 2026-12-31 |
+
 ### Security (`security`)
 
 | Practice | Problem it solves | Evidence | Verified |

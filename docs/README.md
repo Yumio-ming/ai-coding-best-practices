@@ -29,6 +29,12 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | [Next.js cache invalidation](nextjs/use-cache-invalidation.md) | Expired versus stale, what a Server Action adds, multiple instances, and why the first tests missed the bug | 2026-12-28 |
 | [Form submission](nextjs/form-submit.md) | Why React clears the form on a returned error, why "no response" is not "failed", and what a request key stands for | 2026-12-30 |
 
+## React (`react`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [Why streaming chat gets slow](react/streaming-chat-render.md) | Two separate kinds of wasted work, how `memo` fails both ways, what React Compiler does not fix, and why Markdown cannot always be split | 2026-12-31 |
+
 ## Security (`security`)
 
 | Note | What it covers | Updated |
