@@ -40,6 +40,7 @@ README files are in English. Articles and notes are in Chinese.
 | Practice | Problem it solves | Evidence | Verified |
 |---|---|---|---|
 | [Server Actions: check ownership, not just input format](practices/security/server-action-auth.md) | Signed-in users can change other people's data | [Runnable example](experiments/security/2026-12-24-server-action-auth/README.md) | 2026-12-24 |
+| [URL-fetching tools: allow public websites only](practices/security/fetch-url-ssrf.md) | A page or user tricks the AI into reading your private network or cloud credentials | [Runnable example](experiments/security/2026-12-31-fetch-url-ssrf/README.md) | 2026-12-31 |
 
 ## Notes
 
@@ -51,7 +52,7 @@ Background, reasoning and pitfalls: see the [notes index](docs/README.md).
 
 ## Getting started
 
-This is a pnpm + Nx monorepo. Each runnable example is its own package. You need pnpm and Node.js 22.18 or later.
+This is a pnpm + Nx monorepo. Each runnable example is its own package. You need pnpm and Node.js 22.19 or later.
 
 ```bash
 pnpm install            # install dependencies for every example

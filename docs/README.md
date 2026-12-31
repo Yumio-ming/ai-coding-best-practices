@@ -29,6 +29,12 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | [Next.js cache invalidation](nextjs/use-cache-invalidation.md) | Expired versus stale, what a Server Action adds, multiple instances, and why the first tests missed the bug | 2026-12-28 |
 | [Form submission](nextjs/form-submit.md) | Why React clears the form on a returned error, why "no response" is not "failed", and what a request key stands for | 2026-12-30 |
 
+## Security (`security`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [How URL-fetching tools reach private networks](security/fetch-url-ssrf.md) | What each kind of check misses, why DNS is resolved only once, how address rules differ for IPv4 and IPv6, and why a local proxy can block every site | 2026-12-31 |
+
 ## Tooling (`tooling`)
 
 | Note | What it covers | Updated |
