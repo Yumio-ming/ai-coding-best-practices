@@ -21,6 +21,7 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | [Bulk model requests](ai-apps/bulk-requests.md) | Why `Promise.all` loses results, how rate limits refill, why the pause lives in SDK middleware, and why resuming is not exactly-once | 2026-12-28 |
 | [MCP server boundaries](ai-apps/mcp-server-boundaries.md) | Why paths are checked twice, why half a line on stdout is worse than a full one, what errors reveal, and why a server may start twice | 2026-12-29 |
 | [RAG permission filtering](ai-apps/rag-permission-filter.md) | Why filtering can empty the results, what iterative scans solve, why rules belong in the database, and why small test data hides the problem | 2026-12-30 |
+| [Why prompt caching silently fails](ai-apps/prompt-caching.md) | Why caching can cost more than no caching, why automatic caching is not enough, why unchanged content can still miss, and how to detect it | 2027-01-01 |
 
 ## Next.js (`nextjs`)
 

@@ -27,6 +27,7 @@ README files are in English. Articles and notes are in Chinese.
 | [Bulk requests: limit concurrency, pause together, resume](practices/ai-apps/bulk-requests.md) | One failure loses every result, or a rerun pays for finished work again | [Runnable example](experiments/ai-apps/2026-12-28-bulk-requests/README.md) | 2026-12-28 |
 | [MCP servers: contain paths, protect stdout, limit output](practices/ai-apps/mcp-server-boundaries.md) | A tool reads files outside its folder, floods the model with text, or hangs because of a debug print | [Runnable example](experiments/ai-apps/2026-12-29-mcp-server-boundaries/README.md) | 2026-12-29 |
 | [RAG permissions: filter in the database, then check for missing results](practices/ai-apps/rag-permission-filter.md) | Users find documents they may not read, or get "nothing found" when readable ones exist | [Runnable example](experiments/ai-apps/2026-12-30-rag-permission-filter/README.md) | 2026-12-30 |
+| [Prompt caching: keep the prefix identical, mark the shared part](practices/ai-apps/prompt-caching.md) | Caching is on, but a small change silently makes every request cost more | [Runnable example](experiments/ai-apps/2027-01-01-prompt-caching/README.md) | 2027-01-01 |
 
 ### Next.js (`nextjs`)
 
