@@ -41,6 +41,12 @@ README files are in English. Articles and notes are in Chinese.
 |---|---|---|---|
 | [Streaming chat: render only what changed](practices/react/streaming-chat-render.md) | Long conversations get slow because every new piece of text redraws all of it | [Runnable example](experiments/react/2026-12-31-streaming-chat-render/README.md) | 2026-12-31 |
 
+### TypeScript (`typescript`)
+
+| Practice | Problem it solves | Evidence | Verified |
+|---|---|---|---|
+| [AI tools: define once, let the compiler find what you missed](practices/typescript/typed-tool-catalog.md) | A tool is added or a field renamed, everything compiles, and the app breaks for users | [Runnable example](experiments/typescript/2027-01-01-typed-tool-catalog/README.md) | 2027-01-01 |
+
 ### Security (`security`)
 
 | Practice | Problem it solves | Evidence | Verified |

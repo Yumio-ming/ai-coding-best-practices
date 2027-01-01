@@ -35,6 +35,12 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 |---|---|---|
 | [Why streaming chat gets slow](react/streaming-chat-render.md) | Two separate kinds of wasted work, how `memo` fails both ways, what React Compiler does not fix, and why Markdown cannot always be split | 2026-12-31 |
 
+## TypeScript (`typescript`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [Letting the compiler find missed changes](typescript/typed-tool-catalog.md) | What `as` and `default` switch off, what only runtime checks can catch, how to avoid casts with tool-name unions, and why `z.int()` can break strict tools | 2027-01-01 |
+
 ## Security (`security`)
 
 | Note | What it covers | Updated |

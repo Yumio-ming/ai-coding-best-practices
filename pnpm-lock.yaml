@@ -597,6 +597,22 @@ importers:
         specifier: 7.1.2
         version: 7.1.2
 
+  experiments/typescript/2027-01-01-typed-tool-catalog:
+    dependencies:
+      '@anthropic-ai/sdk':
+        specifier: 1.25.0
+        version: 1.25.0(zod@4.6.7)
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@types/node':
+        specifier: 22.20.8
+        version: 22.20.8
+      typescript:
+        specifier: 7.1.2
+        version: 7.1.2
+
 packages:
 
   '@anthropic-ai/sdk@1.25.0':
