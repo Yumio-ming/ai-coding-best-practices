@@ -12,6 +12,7 @@ README files are in English. Articles and notes are in Chinese.
 |---|---|---|---|
 | [Have AI read the Next.js docs bundled with your project](practices/ai-workflow/nextjs-agent-docs.md) | AI writes outdated or non-existent APIs | [Experiment log](experiments/ai-workflow/2026-12-24-nextjs-agent-docs/README.md) | 2026-12-24 |
 | [Claude Code hooks: protect files, check before stopping](practices/ai-workflow/claude-code-hooks.md) | AI edits files it should not touch, or says "done" while checks fail | [Runnable example](experiments/ai-workflow/2026-12-29-claude-code-hooks/README.md) | 2026-12-29 |
+| [Mutation testing: check whether AI-written tests work](practices/ai-workflow/mutation-testing.md) | Tests pass with 100% coverage, yet deleting a business rule goes unnoticed | [Runnable example](experiments/ai-workflow/2027-01-02-mutation-testing/README.md) | 2027-01-02 |
 
 ### Building AI apps (`ai-apps`)
 

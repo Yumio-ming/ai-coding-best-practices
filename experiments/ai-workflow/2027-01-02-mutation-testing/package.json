@@ -1,0 +1,24 @@
+{
+  "name": "mutation-testing",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run && node --test --test-concurrency=3 \"test/*.test.ts\"",
+    "mutation": "stryker run && node scripts/gate.ts reports/mutation.json",
+    "mutation:weak": "stryker run stryker.weak.config.json && node scripts/gate.ts reports/weak.json"
+  },
+  "devDependencies": {
+    "@stryker-mutator/core": "10.3.0",
+    "@stryker-mutator/typescript-checker": "10.3.0",
+    "@stryker-mutator/vitest-runner": "10.3.0",
+    "@types/node": "22.20.8",
+    "@vitest/coverage-v8": "5.1.2",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}

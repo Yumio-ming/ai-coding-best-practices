@@ -1,0 +1,10 @@
+{
+  "plugins": ["@stryker-mutator/vitest-runner", "@stryker-mutator/typescript-checker"],
+  "testRunner": "vitest",
+  "vitest": { "configFile": "vitest.config.ts" },
+  "checkers": ["typescript"],
+  "mutate": ["src/**/*.ts"],
+  "concurrency": 2,
+  "reporters": ["json"],
+  "jsonReporter": { "fileName": "reports/mutation.json" }
+}

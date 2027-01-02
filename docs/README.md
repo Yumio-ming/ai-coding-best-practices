@@ -7,6 +7,7 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 | Note | What it covers | Updated |
 |---|---|---|
 | [How Claude Code hooks fail](ai-workflow/claude-code-hooks.md) | Why a broken hook lets everything through, when to let the AI stop, how to detect changes, and how to test hooks with a fake API | 2026-12-29 |
+| [Why 100% coverage is not enough](ai-workflow/mutation-testing.md) | What coverage cannot tell you, how mutation testing stays fast, and three ways a perfect score can be false | 2027-01-02 |
 
 ## Building AI apps (`ai-apps`)
 

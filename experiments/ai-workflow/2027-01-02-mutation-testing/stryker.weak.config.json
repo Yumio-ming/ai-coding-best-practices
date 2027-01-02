@@ -1,0 +1,11 @@
+{
+  "plugins": ["@stryker-mutator/vitest-runner", "@stryker-mutator/typescript-checker"],
+  "tempDirName": ".stryker-tmp-weak",
+  "testRunner": "vitest",
+  "vitest": { "configFile": "vitest.weak.config.ts" },
+  "checkers": ["typescript"],
+  "mutate": ["src/refund.ts"],
+  "concurrency": 2,
+  "reporters": ["json"],
+  "jsonReporter": { "fileName": "reports/weak.json" }
+}

@@ -1,0 +1,5 @@
+.stryker-tmp*/
+.tmp/
+coverage/
+dist/
+reports/
