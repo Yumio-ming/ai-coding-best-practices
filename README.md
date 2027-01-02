@@ -49,6 +49,12 @@ README files are in English. Articles and notes are in Chinese.
 |---|---|---|---|
 | [AI tools: define once, let the compiler find what you missed](practices/typescript/typed-tool-catalog.md) | A tool is added or a field renamed, everything compiles, and the app breaks for users | [Runnable example](experiments/typescript/2027-01-01-typed-tool-catalog/README.md) | 2027-01-01 |
 
+### Node.js (`node`)
+
+| Practice | Problem it solves | Evidence | Verified |
+|---|---|---|---|
+| [Request context: know whose request spent the tokens](practices/node/request-context.md) | Logs blame the wrong user, or a streamed answer's usage is recorded as 0 | [Runnable example](experiments/node/2027-01-02-request-context/README.md) | 2027-01-02 |
+
 ### Security (`security`)
 
 | Practice | Problem it solves | Evidence | Verified |

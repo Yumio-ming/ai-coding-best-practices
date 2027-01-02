@@ -43,6 +43,12 @@ Learning notes, written in Chinese. They explain how things work, why a decision
 |---|---|---|
 | [Letting the compiler find missed changes](typescript/typed-tool-catalog.md) | What `as` and `default` switch off, what only runtime checks can catch, how to avoid casts with tool-name unions, and why `z.int()` can break strict tools | 2027-01-01 |
 
+## Node.js (`node`)
+
+| Note | What it covers | Updated |
+|---|---|---|
+| [Why request context gets lost](node/request-context.md) | Why streaming and batching break it, why some stream styles work by accident, and why permissions should not depend on it | 2027-01-02 |
+
 ## Security (`security`)
 
 | Note | What it covers | Updated |

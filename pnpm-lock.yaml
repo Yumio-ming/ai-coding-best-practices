@@ -529,6 +529,19 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
+  experiments/node/2027-01-02-request-context:
+    dependencies:
+      '@anthropic-ai/sdk':
+        specifier: 1.25.0
+        version: 1.25.0(zod@4.6.7)
+    devDependencies:
+      '@types/node':
+        specifier: 22.20.8
+        version: 22.20.8
+      typescript:
+        specifier: 7.1.2
+        version: 7.1.2
+
   experiments/react/2026-12-31-streaming-chat-render:
     dependencies:
       marked:
